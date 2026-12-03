@@ -1,4 +1,4 @@
-package com.example.examplemod;
+package com.test.testmod;
 
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
