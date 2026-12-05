@@ -1,7 +1,7 @@
 package com.test.testmod;
 
 import com.test.testmod.testitem.TestItem;
-
+import com.test.testmod.testtabs.TestTabs;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -15,5 +15,7 @@ public class TestMod {
         TestItem.ITEMS.register(bus);
         TestItem.BLOCKS.register(bus);
         TestItem.BLOCKS_ITEM.register(bus);
+        TestTabs.TABS.register(bus);
+        ;
     }
 }
