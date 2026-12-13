@@ -19,6 +19,11 @@ public class TestTabs {
                     .displayItems((params, output) -> {
                         output.accept(TestItem.TEST_ITEM.get());
                         output.accept(TestItem.TEST_BLOCK_ITEM.get());
+                        output.accept(TestItem.TEST_HELMET.get());
+                        output.accept(TestItem.TEST_CHESTPLATE.get());
+                        output.accept(TestItem.TEST_LEGGINGS.get());
+                        output.accept(TestItem.TEST_BOOTS.get());
+                        output.accept(TestItem.TEST_PICKAXE.get());
                     })
                     .build());
 }

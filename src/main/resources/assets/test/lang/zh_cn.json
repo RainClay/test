@@ -1,5 +1,11 @@
 {
-  "item.test.test_item": "测试物品",
-  "block.test.test_block": "测试方块",
-  "item_group.test.test_tabs": "测试标签页"
+    "item.test.test_item": "测试物品",
+    "block.test.test_block": "测试方块",
+    "item_group.test.test_tabs": "测试标签页",
+    "item.test.test_pickaxe": "测试镐子",
+    "item.test.test_helmet": "测试头盔",
+    "item.test.test_chestplate": "测试盔甲",
+    "item.test.test_leggings": "测试护腿",
+    "item.test.test_boots": "测试靴子",
+    "item.test.test_sword": "测试剑"
 }

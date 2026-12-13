@@ -1,4 +1,4 @@
-package com.test.testmod.tools;
+package com.test.testmod.utility;
 
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -8,7 +8,12 @@ import java.util.function.Supplier;
 import com.test.testmod.testitem.*;
 
 public enum ModToolTiers implements Tier {
-    TEST_ITEM(4, 750000, 7.0F, 3.0F, 30,
+    TEST_ITEM(
+            2147483647, /** 矿物等级 */
+            -1, /** 耐久 /正常来说int支持负数*/
+            2147483647.0F, /** 挖掘速度 */
+            2147483646.0F, /** 伤害 */
+            2147483647, /** 附魔相关 */
             () -> Ingredient.of(TestItem.TEST_ITEM.get()));
 
     private final int level;
